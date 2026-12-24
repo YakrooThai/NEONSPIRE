@@ -11,12 +11,15 @@ A 3D-printed desk tower with five screens, 31 RGB LEDs, a pixel-art city where i
 
 ---
 
-## Sponsored by JLCPCB
+## Sponsored by JLCPCB – Ready to Turn Your DIY Circuit into a Real PCB?
 
-The controller board for this project is being redesigned as a real PCB and made by **JLCPCB**.
+NEONSPIRE started on a perfboard, and its controller board is now being redesigned as a real PCB and made by **JLCPCB**.
 
-- **PCB Layout Service:** you send JLCPCB your schematic, and their engineers do the board layout for you, ready for manufacturing. It is useful when the circuit is done but routing the board is the hard part. → [JLCPCB PCB Layout Service](LINK)
-- **PCB fabrication and assembly:** → [JLCPCB](LINK)
+Built a great circuit on a breadboard or perfboard — or finished the schematic for your latest DIY electronics project — and now want a clean, manufacturable PCB? Turning a schematic into a board that routes cleanly, passes DRC, and fabricates reliably takes experience in component placement, routing, and DFM. That's where a professional [PCB layout service](https://design.jlcpcb.com?from=Yakroo108) can save you hours of iteration.
+
+**JLCPCB PCB Layout Service** turns your schematic into production-ready PCB design files. Upload your schematic and board requirements, and professional engineers handle component placement, routing, optimization, and DRC, delivering source documents, Gerber files, BOM, and CPL — with DFM optimization when you place a PCB or PCBA order with JLCPCB.
+
+**[Get $105 Coupon→](https://jlcpcb.com/promotion/1776849103?from=Yakroo108_105)**
 
 The EasyEDA project for the NEONSPIRE board goes in [`04_PCB/`](04_PCB/) (EP2).
 
